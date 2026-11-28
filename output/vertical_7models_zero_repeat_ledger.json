@@ -13,10 +13,11 @@
     "vert916_yasam_aura_kaya_bebek_yalisi_riva_aquarama_bosphorus",
     "gm3_treuus_selene_noir_tr_eu_us_tiffany_dior_zen_fi_20261126_11",
     "gm3_treuus_chloe_bennett_tr_eu_us_bulgari_kurkdjian_c_20261127_12",
-    "gm3_treuus_scarlett_vance_tr_eu_us_vancleef_charlottet_20261128_13"
+    "gm3_treuus_scarlett_vance_tr_eu_us_vancleef_charlottet_20261128_13",
+    "gm3_treuus_kenzo_takahashi_tr_eu_us_patek_rolex_creed_m_20261128_14"
   ],
   "used_photo_hashes": [],
-  "last_model_index": 5,
+  "last_model_index": 6,
   "last_category_index": 4,
   "model_usage_counts": {
     "valentina-cruz": 2,
@@ -25,7 +26,7 @@
     "selene-noir": 2,
     "chloe-bennett": 2,
     "scarlett-vance": 2,
-    "kenzo-takahashi": 1
+    "kenzo-takahashi": 2
   },
   "history": [
     {
@@ -230,6 +231,24 @@
         "C:\\Users\\zenci\\.gemini\\antigravity\\scratch\\luxury-life-ai-bot\\output\\vertical_creations\\gm3_treuus_scarlett_vance_tr_eu_us_vancleef_charlottet_20261128_13\\gm3_treuus_scarlett_vance_tr_eu_us_vancleef_charlottet_20261128_13_vertical_9_16_angle3.jpg"
       ],
       "vertical_video": "C:\\Users\\zenci\\.gemini\\antigravity\\scratch\\luxury-life-ai-bot\\output\\vertical_creations\\gm3_treuus_scarlett_vance_tr_eu_us_vancleef_charlottet_20261128_13\\gm3_treuus_scarlett_vance_tr_eu_us_vancleef_charlottet_20261128_13_1080x1920.mp4",
+      "resolution": "1080x1920 (9:16 Strict Vertical GraphMotion 3.0)"
+    },
+    {
+      "scenario_id": "gm3_treuus_kenzo_takahashi_tr_eu_us_patek_rolex_creed_m_20261128_14",
+      "created_at": "2026-11-28T14:52:59",
+      "category": "taki",
+      "region_badge": "🇹🇷 TR • 🇪🇺 EU • 🇺🇸 US MEN'S HOROLOGY & SCENT",
+      "pinterest_trend_tag": "🔥 PINTEREST MEN'S LUXURY • +160% TREND",
+      "model_id": "kenzo-takahashi",
+      "model_name": "Kenzo Takahashi",
+      "location_name": "Londra New Bond Street • Cenevre Rue du Rhône • İstanbul Bebek Sahil",
+      "elite_poster_9_16": "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_kenzo_takahashi_tr_eu_us_patek_rolex_creed_m_20261128_14/gm3_treuus_kenzo_takahashi_tr_eu_us_patek_rolex_creed_m_20261128_14_elite_ad_poster_9_16.jpg",
+      "vertical_photos": [
+        "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_kenzo_takahashi_tr_eu_us_patek_rolex_creed_m_20261128_14/gm3_treuus_kenzo_takahashi_tr_eu_us_patek_rolex_creed_m_20261128_14_vertical_9_16_angle1.jpg",
+        "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_kenzo_takahashi_tr_eu_us_patek_rolex_creed_m_20261128_14/gm3_treuus_kenzo_takahashi_tr_eu_us_patek_rolex_creed_m_20261128_14_vertical_9_16_angle2.jpg",
+        "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_kenzo_takahashi_tr_eu_us_patek_rolex_creed_m_20261128_14/gm3_treuus_kenzo_takahashi_tr_eu_us_patek_rolex_creed_m_20261128_14_vertical_9_16_angle3.jpg"
+      ],
+      "vertical_video": "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_kenzo_takahashi_tr_eu_us_patek_rolex_creed_m_20261128_14/gm3_treuus_kenzo_takahashi_tr_eu_us_patek_rolex_creed_m_20261128_14_1080x1920.mp4",
       "resolution": "1080x1920 (9:16 Strict Vertical GraphMotion 3.0)"
     }
   ],
