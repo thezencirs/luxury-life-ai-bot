@@ -14,13 +14,14 @@
     "gm3_treuus_selene_noir_tr_eu_us_tiffany_dior_zen_fi_20261126_11",
     "gm3_treuus_chloe_bennett_tr_eu_us_bulgari_kurkdjian_c_20261127_12",
     "gm3_treuus_scarlett_vance_tr_eu_us_vancleef_charlottet_20261128_13",
-    "gm3_treuus_kenzo_takahashi_tr_eu_us_patek_rolex_creed_m_20261128_14"
+    "gm3_treuus_kenzo_takahashi_tr_eu_us_patek_rolex_creed_m_20261128_14",
+    "gm3_treuus_valentina_cruz_tr_eu_us_tiffany_dior_zen_fi_20261129_15"
   ],
   "used_photo_hashes": [],
-  "last_model_index": 6,
+  "last_model_index": 0,
   "last_category_index": 4,
   "model_usage_counts": {
-    "valentina-cruz": 2,
+    "valentina-cruz": 3,
     "guzelai-leyla-001": 2,
     "aura-kaya": 2,
     "selene-noir": 2,
@@ -250,7 +251,25 @@
       ],
       "vertical_video": "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_kenzo_takahashi_tr_eu_us_patek_rolex_creed_m_20261128_14/gm3_treuus_kenzo_takahashi_tr_eu_us_patek_rolex_creed_m_20261128_14_1080x1920.mp4",
       "resolution": "1080x1920 (9:16 Strict Vertical GraphMotion 3.0)"
+    },
+    {
+      "scenario_id": "gm3_treuus_valentina_cruz_tr_eu_us_tiffany_dior_zen_fi_20261129_15",
+      "created_at": "2026-11-29T14:52:40",
+      "category": "taki",
+      "region_badge": "🇹🇷 TR • 🇪🇺 EU • 🇺🇸 US VIRAL AD",
+      "pinterest_trend_tag": "🔥 PINTEREST VIRAL • +142% KAYDETME",
+      "model_id": "valentina-cruz",
+      "model_name": "Valentina Cruz",
+      "location_name": "Miami Design District • Cannes Croisette • Bodrum Yalıkavak Marina VIP",
+      "elite_poster_9_16": "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_valentina_cruz_tr_eu_us_tiffany_dior_zen_fi_20261129_15/gm3_treuus_valentina_cruz_tr_eu_us_tiffany_dior_zen_fi_20261129_15_elite_ad_poster_9_16.jpg",
+      "vertical_photos": [
+        "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_valentina_cruz_tr_eu_us_tiffany_dior_zen_fi_20261129_15/gm3_treuus_valentina_cruz_tr_eu_us_tiffany_dior_zen_fi_20261129_15_vertical_9_16_angle1.jpg",
+        "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_valentina_cruz_tr_eu_us_tiffany_dior_zen_fi_20261129_15/gm3_treuus_valentina_cruz_tr_eu_us_tiffany_dior_zen_fi_20261129_15_vertical_9_16_angle2.jpg",
+        "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_valentina_cruz_tr_eu_us_tiffany_dior_zen_fi_20261129_15/gm3_treuus_valentina_cruz_tr_eu_us_tiffany_dior_zen_fi_20261129_15_vertical_9_16_angle3.jpg"
+      ],
+      "vertical_video": "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_valentina_cruz_tr_eu_us_tiffany_dior_zen_fi_20261129_15/gm3_treuus_valentina_cruz_tr_eu_us_tiffany_dior_zen_fi_20261129_15_1080x1920.mp4",
+      "resolution": "1080x1920 (9:16 Strict Vertical GraphMotion 3.0)"
     }
   ],
-  "last_campaign_index": 2
+  "last_campaign_index": 0
 }
