@@ -1,27 +1,27 @@
-name: "💎 GüzelAI.com (@Sesliluksbot) — TR • EU • US Takı & Kozmetik GraphMotion 3.0 (9:16 Dikey) Otomasyonu"
+name: "💎 GüzelAI (@Sesliluksbot) — Günlük Sabah 1 Dikey Lüks Reels (Kalite Endeksli • Sıfır Carbon/Argon)"
 
 on:
   schedule:
-    # Her sabah saat 09:00 TSİ (06:00 UTC) — Argon'suz GitHub Actions Bulut Otomasyonu
+    # Günde SADECE 1 Kez — Her Sabah Saat 09:00 TSİ (06:00 UTC)
     - cron: "0 6 * * *"
   workflow_dispatch:
     inputs:
-      force_publish:
-        description: "Yeni 9:16 Dikey TR/EU/US Takı & Kozmetik GraphMotion 3.0 Reklamı Üret ve Yayınla (1 = Evet)"
+      force_run:
+        description: "Günlük 1 paylaşım kilidini atlayıp hemen üret (1 = Evet, 0 = Hayır)"
         required: false
-        default: "1"
+        default: "0"
 
 permissions:
   contents: write
 
 concurrency:
-  group: guzelai-treuus-jewelry-cosmetics-graphmotion3
+  group: guzelai-daily-1-luks-reel
   cancel-in-progress: false
 
 jobs:
-  produce-and-deliver-graphmotion3-ad:
+  produce-single-morning-luks-reel:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 20
 
     steps:
       - name: "📥 Depoyu İndir (Checkout)"
@@ -35,38 +35,38 @@ jobs:
           python-version: "3.11"
           cache: "pip"
 
-      - name: "🎬 FFmpeg ve Sinema Font Kütüphanelerini Kur"
+      - name: "🎬 FFmpeg Kurulumu"
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-dejavu-core fonts-liberation
+          sudo apt-get install -y ffmpeg
 
       - name: "📦 Python Bağımlılıklarını Yükle"
         run: |
           pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: "💎 GraphMotion 3.0 TR/EU/US Takı & Kozmetik 9:16 Dikey Reklam Üretimi & Telegram/Web/Pinterest Yayını (Argon'suz Bulut & Instagram Kapalı)"
+      - name: "💎 Sabah 09:00 — Desktop/lüks Kasasından Kalite Endeksli 1 Adet Dikey (9:16) Reels Üret & Telegram'a Gönder"
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID || '995164733' }}
-          GH_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
           ENABLE_INSTAGRAM_PUBLISHING: "0"
         run: |
-          python src/daily_0900_omnichannel_publisher.py --force-publish --skip-ig-upload
+          if [ "${{ github.event.inputs.force_run }}" = "1" ]; then
+            python src/desktop_luks_reels_engine.py --force
+          else
+            python src/desktop_luks_reels_engine.py
+          fi
 
-      - name: "💾 Sıfır-Tekrar Defteri ve Günlük Kanal Aktivite Raporunu GitHub Deposuna Kaydet"
+      - name: "💾 Günlük 1 Paylaşım Defteri ve Kalite Endeksi Raporunu Depoya Kaydet"
         if: ${{ always() }}
         run: |
-          git config user.name "GuzelAI GraphMotion 3.0 Bot"
+          git config user.name "GuzelAI Daily 1-Reel Bot"
           git config user.email "bot@guzelai.com"
           for f in \
-            output/vertical_7models_zero_repeat_ledger.json \
-            output/daily_omnichannel_published_ledger.json \
-            output/reports/agent_self_activity_ledger.json \
-            output/reports/daily_channel_activity_report_latest.md \
-            output/reports/daily_channel_activity_report_latest.json; do
+            output/desktop_luks_vault_ledger.json \
+            output/reports/luks_quality_index_latest.json; do
             if [ -e "$f" ]; then
               git add -f "$f" || true
             fi
           done
-          git diff --staged --quiet || (git commit -m "chore(graphmotion3): persist 7-model zero-repeat ledger & daily channel report [skip ci]" && (git pull --rebase origin main || true) && git push)
+          git diff --staged --quiet || (git commit -m "chore(luks-daily-1): persist vault ledger & LQI report [skip ci]" && (git pull --rebase origin main || true) && git push)

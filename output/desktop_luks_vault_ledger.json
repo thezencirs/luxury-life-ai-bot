@@ -1,0 +1,25 @@
+{
+  "daily_target": "1_post_per_day_morning_0900",
+  "completed_episode_ids": [
+    "luks_ep01_riviera_superyacht_royaloak_sunset"
+  ],
+  "used_custom_files": [],
+  "last_publish_date": "2026-12-02",
+  "history": [
+    {
+      "date": "2026-12-02",
+      "published_at": "2026-12-02 13:25:38",
+      "episode_id": "luks_ep01_riviera_superyacht_royaloak_sunset",
+      "title": "Riviera Golden Hour • Superyacht & Haute Horlogerie",
+      "source_files": [
+        "lux (1).jpg",
+        "lux (31).jpg",
+        "lux (38).jpg",
+        "lux (2).jpg"
+      ],
+      "lqi_score": 94.4,
+      "video_path": "C:\\Users\\zenci\\.gemini\\antigravity\\scratch\\luxury-life-ai-bot\\output\\luks_daily_reels\\luks_ep01_riviera_superyacht_royaloak_sunset_1080x1920.mp4",
+      "size_mb": 18.0
+    }
+  ]
+}

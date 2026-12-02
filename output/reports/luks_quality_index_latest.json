@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-02",
+  "daily_cadence_policy": "Sabah 09:00 TSİ — Günde Sadece 1 İçerik (0 Carbon/Neon Arka Plan Tüketimi)",
+  "vault_sync": {
+    "desktop_source_present": true,
+    "newly_synced_count": 36,
+    "clean_vault_count": 36
+  },
+  "episode_id": "luks_ep01_riviera_superyacht_royaloak_sunset",
+  "title": "Riviera Golden Hour • Superyacht & Haute Horlogerie",
+  "source_files_from_desktop_luks": [
+    "lux (1).jpg",
+    "lux (31).jpg",
+    "lux (38).jpg",
+    "lux (2).jpg"
+  ],
+  "render_quality": {
+    "video_path": "C:\\Users\\zenci\\.gemini\\antigravity\\scratch\\luxury-life-ai-bot\\output\\luks_daily_reels\\luks_ep01_riviera_superyacht_royaloak_sunset_1080x1920.mp4",
+    "resolution": "1080x1920",
+    "aspect_ratio": "9:16",
+    "fps": 30,
+    "duration_sec": 12.8,
+    "size_mb": 18.0,
+    "text_overlay_clutter": "ZERO (100% Pure Clean Cinema Frame)",
+    "luxury_quality_index_lqi": 94.4,
+    "lqi_threshold": 88.0,
+    "lqi_passed": true,
+    "shot_scores": [
+      {
+        "file": "lux (1).jpg",
+        "width": 736,
+        "height": 1308,
+        "aspect_ratio": 1.78,
+        "laplacian_sharpness": 1869.0,
+        "lqi_score": 98.4,
+        "passed": true
+      },
+      {
+        "file": "lux (31).jpg",
+        "width": 675,
+        "height": 1200,
+        "aspect_ratio": 1.78,
+        "laplacian_sharpness": 27.1,
+        "lqi_score": 91.8,
+        "passed": true
+      },
+      {
+        "file": "lux (38).jpg",
+        "width": 736,
+        "height": 1104,
+        "aspect_ratio": 1.5,
+        "laplacian_sharpness": 93.8,
+        "lqi_score": 94.0,
+        "passed": true
+      },
+      {
+        "file": "lux (2).jpg",
+        "width": 736,
+        "height": 1308,
+        "aspect_ratio": 1.78,
+        "laplacian_sharpness": 458.7,
+        "lqi_score": 88.5,
+        "passed": true
+      }
+    ]
+  },
+  "telegram_delivery": {
+    "sent": true,
+    "chat_id": "995164733",
+    "mode": "single_clean_vertical_reel_only"
+  }
+}
