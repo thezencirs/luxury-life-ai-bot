@@ -1,29 +1,29 @@
 {
-  "report_date": "2026-11-30",
-  "generated_at": "2026-11-30 18:00:06",
+  "report_date": "2026-12-02",
+  "generated_at": "2026-12-02 00:53:42",
   "engine": "Sıfır-Flow %100 Dikey (9:16 — 1080x1920) Fotogerçekçi Fotoğraf & Sinema Motoru",
   "schedule": "Her Gün Saat 09:00 (7 Resmi GuzelAI Mankeni Rotasyonu + %100 Özgün Senaryo)",
   "published_creation": {
-    "scenario_id": "gm3_treuus_guzelai_leyla_001_tr_eu_us_bulgari_kurkdjian_c_20261130_16",
-    "video_name": "gm3_treuus_guzelai_leyla_001_tr_eu_us_bulgari_kurkdjian_c_20261130_16_1080x1920.mp4",
-    "video_path": "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_guzelai_leyla_001_tr_eu_us_bulgari_kurkdjian_c_20261130_16/gm3_treuus_guzelai_leyla_001_tr_eu_us_bulgari_kurkdjian_c_20261130_16_1080x1920.mp4",
+    "scenario_id": "gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17",
+    "video_name": "gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17_1080x1920.mp4",
+    "video_path": "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17/gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17_1080x1920.mp4",
     "vertical_photos": [
-      "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_guzelai_leyla_001_tr_eu_us_bulgari_kurkdjian_c_20261130_16/gm3_treuus_guzelai_leyla_001_tr_eu_us_bulgari_kurkdjian_c_20261130_16_elite_ad_poster_9_16.jpg",
-      "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_guzelai_leyla_001_tr_eu_us_bulgari_kurkdjian_c_20261130_16/gm3_treuus_guzelai_leyla_001_tr_eu_us_bulgari_kurkdjian_c_20261130_16_vertical_9_16_angle1.jpg",
-      "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_guzelai_leyla_001_tr_eu_us_bulgari_kurkdjian_c_20261130_16/gm3_treuus_guzelai_leyla_001_tr_eu_us_bulgari_kurkdjian_c_20261130_16_vertical_9_16_angle2.jpg",
-      "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_guzelai_leyla_001_tr_eu_us_bulgari_kurkdjian_c_20261130_16/gm3_treuus_guzelai_leyla_001_tr_eu_us_bulgari_kurkdjian_c_20261130_16_vertical_9_16_angle3.jpg"
+      "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17/gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17_elite_ad_poster_9_16.jpg",
+      "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17/gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17_vertical_9_16_angle1.jpg",
+      "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17/gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17_vertical_9_16_angle2.jpg",
+      "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17/gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17_vertical_9_16_angle3.jpg"
     ],
-    "size_mb": 16.73,
+    "size_mb": 16.82,
     "resolution": "1080x1920 (Strict 9:16 Vertical Photo & Video)",
-    "category": "makyaj",
-    "category_label": "💄 En İyi Lüks Makyaj & Cilt Bakımı",
-    "title": "Viral Kokular, Cam Cilt & 18K Altın: Baccarat Rouge 540, Bulgari Serpenti & Chanel Sublimage 🌹🐍",
-    "guzelai_model_name": "Leyla (guzelai.com)",
-    "location_name": "New York Fifth Avenue • Paris Place Vendôme • İstanbul Nişantaşı",
+    "category": "taki",
+    "category_label": "💎 En İyi Yüksek Mücevherat & Saat",
+    "title": "Pinterest En Çok Kaydedilen Seçki: Van Cleef Alhambra, Chopard Happy Diamonds & Tom Ford Glow 🍀💎",
+    "guzelai_model_name": "Aura Kaya (guzelai.com)",
+    "location_name": "Beverly Hills Rodeo Drive • Milano Via Monte Napoleone • İstanbul Zorlu VIP",
     "featured_products": [
-      "MAISON FRANCIS KURKDJIAN – Baccarat Rouge 540 Extrait de Parfum 70ml (Viral Scent Stack) (21.400 TL • €465 • $495)",
-      "BULGARI / ATASAY PRIVÉ – Serpenti Viper 18K Pembe Altın Tam Tur Pırlanta Kelepçe (€34.000 • 1.240.000 TL)",
-      "CHANEL & GUERLAIN – Sublimage L'Extrait Gece İksiri & Gold Nobile Cam Cilt Serumu (28.900 TL • $680)"
+      "VAN CLEEF & ARPELS / KOÇAK – Vintage Alhambra 10 Motif 18K Altın & Sedef Gerdanlık ($9.650 • €8.900 • 345.000 TL)",
+      "CHOPARD – Happy Sport 18K Rose Gold Hareketli Pırlantalı Saat (€18.500 • 675.000 TL)",
+      "TOM FORD BEAUTY – Soleil Brûlant Altın Işıltı Yağı & Shade and Illuminate Seti (11.250 TL • $310)"
     ]
   },
   "official_7_models_roster": [
@@ -88,7 +88,7 @@
         },
         "995164733": {
           "vertical_photo": true,
-          "vertical_video": false,
+          "vertical_video": true,
           "caption": true
         }
       }
@@ -138,12 +138,12 @@
     }
   },
   "agent_self_audit": {
-    "audit_timestamp_iso": "2026-11-30T18:04:26",
-    "report_date": "2026-11-30",
+    "audit_timestamp_iso": "2026-12-02T00:55:14",
+    "report_date": "2026-12-02",
     "engine": "guzelai_pure_vertical_9_16_cinema_zero_flow (Google Flow Devre Dışı)",
-    "published_scenario_id": "gm3_treuus_guzelai_leyla_001_tr_eu_us_bulgari_kurkdjian_c_20261130_16",
-    "published_category": "makyaj",
-    "published_model": "Leyla (guzelai.com)",
+    "published_scenario_id": "gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17",
+    "published_category": "taki",
+    "published_model": "Aura Kaya (guzelai.com)",
     "vertical_photos_verified": "3x 1080x1920 (9:16 Strict Vertical JPEG)",
     "vertical_video_verified": "1080x1920 @ 30fps (9:16 Strict Vertical MP4, CRF 12)",
     "google_flow_disabled": true,
@@ -160,7 +160,7 @@
     "model_rotation_counts": {
       "valentina-cruz": 3,
       "guzelai-leyla-001": 3,
-      "aura-kaya": 2,
+      "aura-kaya": 3,
       "selene-noir": 2,
       "chloe-bennett": 2,
       "scarlett-vance": 2,
@@ -172,6 +172,6 @@
       "automated_uploads": "DISABLED (0 requests to instagram.com)",
       "violation_risk_pct": 0.0
     },
-    "self_directive_for_next_24h": "Google Flow tamamen kapatıldı; %100 dikey (9:16 — 1080x1920) fotoğraf ve sinema video motoru aktif. 7 resmi guzelai.com mankeni rotasyonunda yarın sabah 09:00'da sıradaki manken 'Aura Kaya' ile daha önce hiç kullanılmamış yeni bir lüks senaryo, dikey fotoğraf ve dikey video üretilecek."
+    "self_directive_for_next_24h": "Google Flow tamamen kapatıldı; %100 dikey (9:16 — 1080x1920) fotoğraf ve sinema video motoru aktif. 7 resmi guzelai.com mankeni rotasyonunda yarın sabah 09:00'da sıradaki manken 'Selene Noir' ile daha önce hiç kullanılmamış yeni bir lüks senaryo, dikey fotoğraf ve dikey video üretilecek."
   }
 }

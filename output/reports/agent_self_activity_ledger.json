@@ -1,7 +1,7 @@
 {
   "agent_identity": "GüzelAI Omnichannel Autonomous Director & Self-Auditor (Zero-Flow 9:16 Vertical Edition)",
   "schedule_policy": "Every Day at 09:00 AM — 100% Unique 9:16 Vertical Photo + Video Across 7 Official GuzelAI Models",
-  "total_self_audits": 3,
+  "total_self_audits": 4,
   "entries": [
     {
       "audit_timestamp_iso": "2026-11-28T14:55:13",
@@ -113,15 +113,52 @@
         "violation_risk_pct": 0.0
       },
       "self_directive_for_next_24h": "Google Flow tamamen kapatıldı; %100 dikey (9:16 — 1080x1920) fotoğraf ve sinema video motoru aktif. 7 resmi guzelai.com mankeni rotasyonunda yarın sabah 09:00'da sıradaki manken 'Aura Kaya' ile daha önce hiç kullanılmamış yeni bir lüks senaryo, dikey fotoğraf ve dikey video üretilecek."
+    },
+    {
+      "audit_timestamp_iso": "2026-12-02T00:55:14",
+      "report_date": "2026-12-02",
+      "engine": "guzelai_pure_vertical_9_16_cinema_zero_flow (Google Flow Devre Dışı)",
+      "published_scenario_id": "gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17",
+      "published_category": "taki",
+      "published_model": "Aura Kaya (guzelai.com)",
+      "vertical_photos_verified": "3x 1080x1920 (9:16 Strict Vertical JPEG)",
+      "vertical_video_verified": "1080x1920 @ 30fps (9:16 Strict Vertical MP4, CRF 12)",
+      "google_flow_disabled": true,
+      "legal_disclosure_verified": true,
+      "official_7_models_roster": [
+        "Valentina Cruz",
+        "Leyla",
+        "Aura Kaya",
+        "Selene Noir",
+        "Chloe Bennett",
+        "Scarlett Vance",
+        "Kenzo Takahashi"
+      ],
+      "model_rotation_counts": {
+        "valentina-cruz": 3,
+        "guzelai-leyla-001": 3,
+        "aura-kaya": 3,
+        "selene-noir": 2,
+        "chloe-bennett": 2,
+        "scarlett-vance": 2,
+        "kenzo-takahashi": 2
+      },
+      "instagram_safety_verdict": {
+        "status": "HARD_DISABLED_BY_USER (Sayfa kilitli — Sıfır temas kilidi)",
+        "browser_port_9230": "Permanently Closed & Untouched",
+        "automated_uploads": "DISABLED (0 requests to instagram.com)",
+        "violation_risk_pct": 0.0
+      },
+      "self_directive_for_next_24h": "Google Flow tamamen kapatıldı; %100 dikey (9:16 — 1080x1920) fotoğraf ve sinema video motoru aktif. 7 resmi guzelai.com mankeni rotasyonunda yarın sabah 09:00'da sıradaki manken 'Selene Noir' ile daha önce hiç kullanılmamış yeni bir lüks senaryo, dikey fotoğraf ve dikey video üretilecek."
     }
   ],
   "latest_self_audit": {
-    "audit_timestamp_iso": "2026-11-30T18:04:26",
-    "report_date": "2026-11-30",
+    "audit_timestamp_iso": "2026-12-02T00:55:14",
+    "report_date": "2026-12-02",
     "engine": "guzelai_pure_vertical_9_16_cinema_zero_flow (Google Flow Devre Dışı)",
-    "published_scenario_id": "gm3_treuus_guzelai_leyla_001_tr_eu_us_bulgari_kurkdjian_c_20261130_16",
-    "published_category": "makyaj",
-    "published_model": "Leyla (guzelai.com)",
+    "published_scenario_id": "gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17",
+    "published_category": "taki",
+    "published_model": "Aura Kaya (guzelai.com)",
     "vertical_photos_verified": "3x 1080x1920 (9:16 Strict Vertical JPEG)",
     "vertical_video_verified": "1080x1920 @ 30fps (9:16 Strict Vertical MP4, CRF 12)",
     "google_flow_disabled": true,
@@ -138,7 +175,7 @@
     "model_rotation_counts": {
       "valentina-cruz": 3,
       "guzelai-leyla-001": 3,
-      "aura-kaya": 2,
+      "aura-kaya": 3,
       "selene-noir": 2,
       "chloe-bennett": 2,
       "scarlett-vance": 2,
@@ -150,6 +187,6 @@
       "automated_uploads": "DISABLED (0 requests to instagram.com)",
       "violation_risk_pct": 0.0
     },
-    "self_directive_for_next_24h": "Google Flow tamamen kapatıldı; %100 dikey (9:16 — 1080x1920) fotoğraf ve sinema video motoru aktif. 7 resmi guzelai.com mankeni rotasyonunda yarın sabah 09:00'da sıradaki manken 'Aura Kaya' ile daha önce hiç kullanılmamış yeni bir lüks senaryo, dikey fotoğraf ve dikey video üretilecek."
+    "self_directive_for_next_24h": "Google Flow tamamen kapatıldı; %100 dikey (9:16 — 1080x1920) fotoğraf ve sinema video motoru aktif. 7 resmi guzelai.com mankeni rotasyonunda yarın sabah 09:00'da sıradaki manken 'Selene Noir' ile daha önce hiç kullanılmamış yeni bir lüks senaryo, dikey fotoğraf ve dikey video üretilecek."
   }
 }

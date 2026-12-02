@@ -2,11 +2,12 @@
   "published_video_names": [
     "gm3_treuus_kenzo_takahashi_tr_eu_us_patek_rolex_creed_m_20261128_14_1080x1920.mp4",
     "gm3_treuus_valentina_cruz_tr_eu_us_tiffany_dior_zen_fi_20261129_15_1080x1920.mp4",
-    "gm3_treuus_guzelai_leyla_001_tr_eu_us_bulgari_kurkdjian_c_20261130_16_1080x1920.mp4"
+    "gm3_treuus_guzelai_leyla_001_tr_eu_us_bulgari_kurkdjian_c_20261130_16_1080x1920.mp4",
+    "gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17_1080x1920.mp4"
   ],
   "published_sha256": [],
-  "last_publish_date": "2026-11-30",
-  "last_category": "makyaj",
+  "last_publish_date": "2026-12-02",
+  "last_category": "taki",
   "history": [
     {
       "date": "2026-11-28",
@@ -211,6 +212,90 @@
             "995164733": {
               "vertical_photo": true,
               "vertical_video": false,
+              "caption": true
+            }
+          }
+        },
+        "instagram_guzelaicom": {
+          "status": "hard_disabled_by_user_account_locked",
+          "logged_in": false,
+          "zero_violation": true,
+          "detail": "Kullanıcı talimatıyla @guzelaicom Instagram hesabına tüm otomatik paylaşım, tarayıcı ve oturum erişimi %100 kapatıldı (Sayfa kilitli — Sıfır temas). İçerik yalnızca çevrimdışı output/channels/instagram_manual/ ve Telegram @Sesliluksbot üzerinde hazırlandı."
+        },
+        "other_guzelai_channels": {
+          "tiktok": {
+            "status": "synced_9_16_vertical_photo_and_video",
+            "handle": "@guzelaicom",
+            "url": "https://www.tiktok.com/@guzelaicom",
+            "mode": "9:16 Dikey Fotoğraf + 1080x1920 Video FYP Paketi Hazır",
+            "video_path": "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/channels/tiktok/daily_0900_reel_1080x1920.mp4"
+          },
+          "youtube_shorts": {
+            "status": "synced_9_16_vertical_photo_and_video",
+            "handle": "@guzelaicom",
+            "url": "https://www.youtube.com/@guzelaicom/shorts",
+            "mode": "9:16 Dikey Shorts Video + Mağaza Linkli Açıklama Hazır",
+            "video_path": "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/channels/youtube_shorts/daily_0900_reel_1080x1920.mp4"
+          },
+          "x_twitter": {
+            "status": "synced_9_16_vertical_photo_and_video",
+            "handle": "@guzelaicom",
+            "url": "https://x.com/guzelaicom",
+            "mode": "9:16 Dikey Fotoğraf + Video + Kısa Zincir Metni Hazır",
+            "video_path": "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/channels/x_twitter/daily_0900_reel_1080x1920.mp4"
+          },
+          "threads": {
+            "status": "synced_9_16_vertical_photo_and_video",
+            "handle": "@guzelaicom",
+            "url": "https://www.threads.net/@guzelaicom",
+            "mode": "Instagram SSO Bağlı 9:16 Dikey Fotoğraf & Video Paketi Hazır",
+            "video_path": "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/channels/threads/daily_0900_reel_1080x1920.mp4"
+          },
+          "whatsapp_channel": {
+            "status": "synced_9_16_vertical_photo_and_video",
+            "handle": "GüzelAI Lüks & Kombin Kanalı",
+            "url": "https://guzelai.com/#kombinler",
+            "mode": "9:16 Dikey Fotoğraf + Video + Doğrudan Mağaza Linkleri Hazır",
+            "video_path": "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/channels/whatsapp_channel/daily_0900_reel_1080x1920.mp4"
+          }
+        }
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "published_at": "2026-12-02 00:53:42",
+      "scenario_id": "gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17",
+      "video_name": "gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17_1080x1920.mp4",
+      "hero_vertical_photo": "gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17_elite_ad_poster_9_16.jpg",
+      "category": "taki",
+      "guzelai_model_name": "Aura Kaya (guzelai.com)",
+      "title": "Pinterest En Çok Kaydedilen Seçki: Van Cleef Alhambra, Chopard Happy Diamonds & Tom Ford Glow 🍀💎",
+      "channel_results": {
+        "guzelai_website": {
+          "status": "published_live_vertical_9_16",
+          "clips_section_url": "https://guzelai.com/#clips-section",
+          "showcase_url": "https://guzelai.com/#kombinler",
+          "clip_synced": true,
+          "showcase_sync": false
+        },
+        "pinterest_guzelaicom": {
+          "status": "rss_and_metadata_ready",
+          "account_url": "https://tr.pinterest.com/guzelaicom/",
+          "rss_url": "https://guzelai.com/pinterest-rss.xml",
+          "format": "9:16 Dikey (1080x1920) Fotoğraf Pin"
+        },
+        "telegram_sesliluksbot": {
+          "status": "published_vertical_photo_and_video",
+          "bot_handle": "@Sesliluksbot",
+          "delivered": {
+            "8874878004": {
+              "vertical_photo": false,
+              "vertical_video": false,
+              "caption": false
+            },
+            "995164733": {
+              "vertical_photo": true,
+              "vertical_video": true,
               "caption": true
             }
           }

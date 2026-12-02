@@ -16,15 +16,16 @@
     "gm3_treuus_scarlett_vance_tr_eu_us_vancleef_charlottet_20261128_13",
     "gm3_treuus_kenzo_takahashi_tr_eu_us_patek_rolex_creed_m_20261128_14",
     "gm3_treuus_valentina_cruz_tr_eu_us_tiffany_dior_zen_fi_20261129_15",
-    "gm3_treuus_guzelai_leyla_001_tr_eu_us_bulgari_kurkdjian_c_20261130_16"
+    "gm3_treuus_guzelai_leyla_001_tr_eu_us_bulgari_kurkdjian_c_20261130_16",
+    "gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17"
   ],
   "used_photo_hashes": [],
-  "last_model_index": 1,
+  "last_model_index": 2,
   "last_category_index": 4,
   "model_usage_counts": {
     "valentina-cruz": 3,
     "guzelai-leyla-001": 3,
-    "aura-kaya": 2,
+    "aura-kaya": 3,
     "selene-noir": 2,
     "chloe-bennett": 2,
     "scarlett-vance": 2,
@@ -288,7 +289,25 @@
       ],
       "vertical_video": "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_guzelai_leyla_001_tr_eu_us_bulgari_kurkdjian_c_20261130_16/gm3_treuus_guzelai_leyla_001_tr_eu_us_bulgari_kurkdjian_c_20261130_16_1080x1920.mp4",
       "resolution": "1080x1920 (9:16 Strict Vertical GraphMotion 3.0)"
+    },
+    {
+      "scenario_id": "gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17",
+      "created_at": "2026-12-02T00:53:42",
+      "category": "taki",
+      "region_badge": "🇹🇷 TR • 🇪🇺 EU • 🇺🇸 US HIGH SAVES",
+      "pinterest_trend_tag": "🔥 PINTEREST TOP SAVED • QUIET LUXURY GLOW",
+      "model_id": "aura-kaya",
+      "model_name": "Aura Kaya",
+      "location_name": "Beverly Hills Rodeo Drive • Milano Via Monte Napoleone • İstanbul Zorlu VIP",
+      "elite_poster_9_16": "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17/gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17_elite_ad_poster_9_16.jpg",
+      "vertical_photos": [
+        "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17/gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17_vertical_9_16_angle1.jpg",
+        "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17/gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17_vertical_9_16_angle2.jpg",
+        "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17/gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17_vertical_9_16_angle3.jpg"
+      ],
+      "vertical_video": "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/vertical_creations/gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17/gm3_treuus_aura_kaya_tr_eu_us_vancleef_charlottet_20261202_17_1080x1920.mp4",
+      "resolution": "1080x1920 (9:16 Strict Vertical GraphMotion 3.0)"
     }
   ],
-  "last_campaign_index": 1
+  "last_campaign_index": 2
 }
