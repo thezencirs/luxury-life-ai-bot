@@ -1,72 +1,72 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "daily_cadence_policy": "Sabah 09:00 TSİ — Günde Sadece 1 İçerik (0 Carbon/Neon Arka Plan Tüketimi)",
   "vault_sync": {
-    "desktop_source_present": true,
-    "newly_synced_count": 36,
+    "desktop_source_present": false,
+    "newly_synced_count": 0,
     "clean_vault_count": 36
   },
-  "episode_id": "luks_ep01_riviera_superyacht_royaloak_sunset",
-  "title": "Riviera Golden Hour • Superyacht & Haute Horlogerie",
+  "episode_id": "luks_ep02_private_jet_dusk_departure",
+  "title": "Private Aviation • Golden Dusk & First Class Cabin",
   "source_files_from_desktop_luks": [
-    "lux (1).jpg",
-    "lux (31).jpg",
-    "lux (38).jpg",
-    "lux (2).jpg"
+    "lux (19).jpg",
+    "lux (18).jpg",
+    "lux (35).jpg",
+    "lux (42).jpg"
   ],
   "render_quality": {
-    "video_path": "C:\\Users\\zenci\\.gemini\\antigravity\\scratch\\luxury-life-ai-bot\\output\\luks_daily_reels\\luks_ep01_riviera_superyacht_royaloak_sunset_1080x1920.mp4",
+    "video_path": "/home/runner/work/luxury-life-ai-bot/luxury-life-ai-bot/output/luks_daily_reels/luks_ep02_private_jet_dusk_departure_1080x1920.mp4",
     "resolution": "1080x1920",
     "aspect_ratio": "9:16",
     "fps": 30,
     "duration_sec": 12.8,
-    "size_mb": 18.0,
+    "size_mb": 19.34,
     "text_overlay_clutter": "ZERO (100% Pure Clean Cinema Frame)",
-    "luxury_quality_index_lqi": 94.4,
+    "luxury_quality_index_lqi": 97.0,
     "lqi_threshold": 88.0,
     "lqi_passed": true,
     "shot_scores": [
       {
-        "file": "lux (1).jpg",
-        "width": 736,
-        "height": 1308,
-        "aspect_ratio": 1.78,
-        "laplacian_sharpness": 1869.0,
-        "lqi_score": 98.4,
-        "passed": true
-      },
-      {
-        "file": "lux (31).jpg",
-        "width": 675,
-        "height": 1200,
-        "aspect_ratio": 1.78,
-        "laplacian_sharpness": 27.1,
-        "lqi_score": 91.8,
-        "passed": true
-      },
-      {
-        "file": "lux (38).jpg",
+        "file": "lux (19).jpg",
         "width": 736,
         "height": 1104,
         "aspect_ratio": 1.5,
-        "laplacian_sharpness": 93.8,
-        "lqi_score": 94.0,
+        "laplacian_sharpness": 454.0,
+        "lqi_score": 96.1,
         "passed": true
       },
       {
-        "file": "lux (2).jpg",
+        "file": "lux (18).jpg",
         "width": 736,
-        "height": 1308,
-        "aspect_ratio": 1.78,
-        "laplacian_sharpness": 458.7,
-        "lqi_score": 88.5,
+        "height": 1076,
+        "aspect_ratio": 1.46,
+        "laplacian_sharpness": 167.8,
+        "lqi_score": 94.8,
+        "passed": true
+      },
+      {
+        "file": "lux (35).jpg",
+        "width": 736,
+        "height": 1104,
+        "aspect_ratio": 1.5,
+        "laplacian_sharpness": 715.3,
+        "lqi_score": 96.7,
+        "passed": true
+      },
+      {
+        "file": "lux (42).jpg",
+        "width": 600,
+        "height": 1200,
+        "aspect_ratio": 2.0,
+        "laplacian_sharpness": 851.6,
+        "lqi_score": 99.1,
         "passed": true
       }
     ]
   },
   "telegram_delivery": {
-    "sent": true,
-    "chat_id": "995164733",
+    "sent": false,
+    "chat_id": "8874878004,995164733",
     "mode": "single_clean_vertical_reel_only"
   }
 }
