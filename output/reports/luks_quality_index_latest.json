@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "daily_cadence_policy": "Sabah 09:00 TSİ — Günde Sadece 1 İçerik (0 Carbon/Neon Arka Plan Tüketimi)",
   "vault_sync": {
     "desktop_source_present": false,
@@ -20,7 +20,7 @@
     "aspect_ratio": "9:16",
     "fps": 30,
     "duration_sec": 12.8,
-    "size_mb": 19.44,
+    "size_mb": 19.36,
     "text_overlay_clutter": "ZERO (100% Pure Clean Cinema Frame)",
     "luxury_quality_index_lqi": 97.0,
     "lqi_threshold": 88.0,
